@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Type mee met svg</title>
+    <link rel="stylesheet" href="styles/remedie.css">
+    <!-- <link rel="stylesheet" href="styles/style.css"> -->
+    <style>
+        svg {
+            fill: white;
+            stroke: crimson;
+            stroke-width: 3;
+
+            display: block;
+            height: 90svh;
+            margin: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Type mee met svg</h1>
+
+
+
+<svg viewBox="0 0 300 400">
+    <circle cx="215" cy="80" r="45"/>
+
+    <line x1="60" y1="2" x2="60" y2="70"/>
+    <circle cx="60" cy="80" r="10"/>
+
+    <line x1="110" y1="2" x2="110" y2="30"/>
+    <circle cx="110" cy="40" r="10"/>
+
+    <!-- Kader. Het kader blijft onderaan.-->
+    <!--1.5, omdat de rand voor de helft buiten het element is en voor de helft
+    binnen het element. Zonder de verplaatsing (1.5, 1.5) valt de rand er voor 
+    de helft buiten.-->
+    <rect x="1.5" y="1.5" width="297" height="397" fill="none"
+    rx="12"/>
+
+    <polygon fill="url(#strepen)" 
+        points="111,308 250, 160 310, 320 310, 398"/>
+
+    <polygon 
+        points="-10,410 -10,260 100, 150 310, 360 310, 410"/>
+
+    <!--Boom-->
+    <path fill="none"
+    d="M100 200 V350
+    M90 210 L100 200 L110 210
+    M80 235 L100 215 L120 235
+    M70 260 L100 230 L130 260
+    M60 285 L100 245 L140 285
+    M50 310 L100 260 L150 310
+    M40 335 L100 275 L160 335"
+    stroke="green"
+    />
+
+    <defs>
+        <pattern id="strepen" width="8" height="8"
+        patternUnits="userSpaceOnUse" patternTransform="rotate(45)"
+        >
+
+        <line x1="4" y1="0" x2="4" y2="8" stroke-width="2"/>
+            
+        </pattern>
+
+    </defs>
+
+    <!--URL: -->
+
+</svg>
+
+
+</body>
+
+</html>
